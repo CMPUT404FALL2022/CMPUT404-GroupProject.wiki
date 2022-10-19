@@ -1,0 +1,23 @@
+Welcome to the CMPUT404-SocialDistribution wiki!
+
+## Members
+| Member Name | CCID   |
+| ----------- | ------ |
+| Wenhao Cao  | wcao4  |
+| Kexun Niu   | kexun  |
+| Ning Sun    | ning2  |
+| Mengju Liao | mengju |
+| Xuantong Ma         | xuantong    |
+
+## Meeting Record
+  * [2022-10-19](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/Meeting-221019)
+  
+
+
+## MileStone
+* Part 1
+  * 
+* Part 2
+  * 
+* Part 3
+  * 
