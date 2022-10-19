@@ -15,6 +15,10 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 
 
 ## MileStone
+* Part 0
+  * Team up.
+  * Create Git Repo.
+
 * Part 1
   * 
 * Part 2
