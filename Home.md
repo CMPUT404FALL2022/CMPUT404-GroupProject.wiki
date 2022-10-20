@@ -21,6 +21,7 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 
 * Part 1
   * [User Stories](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/user-stories)
+  * [Can DO](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/can-do)
 * Part 2
   * 
 * Part 3
