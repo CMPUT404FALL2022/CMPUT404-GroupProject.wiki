@@ -68,8 +68,7 @@ public]
 
 - *  my server will know about my friends.
 
-- *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-
-directional follow is a true friend.
+- *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 
 - *  I want to know if I have friend requests.
 
