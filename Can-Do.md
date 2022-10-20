@@ -1,4 +1,6 @@
 ## Can be Done in Part I
+
+[Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ```diff
 Progress: 0/27
 ```
