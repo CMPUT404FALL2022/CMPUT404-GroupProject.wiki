@@ -6,6 +6,7 @@ Progress: 0/27
 ## As an Author:
 ```diff
 - #### .
+
 - *  I want to make public posts.
 
 - *  I want to edit public posts.
@@ -60,6 +61,7 @@ directional follow is a true friend.
 ## As a server admin:
 ```diff
 - #### .
+
 - *  As a server admin, images can be hosted on my server.
 
 - *  As a server admin, I want to host multiple authors on my server
