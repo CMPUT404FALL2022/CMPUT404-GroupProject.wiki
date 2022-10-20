@@ -20,7 +20,6 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 * Part 0
   * Team up.
   * Create Git Repo.
-
 * Part 1
   * [Can DO](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/can-do)
 * Part 2
