@@ -1,8 +1,9 @@
 # Product Backlog
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 0/43 (22/43 needed for this part)
+Current 0/43
 
+<hr>
 
 ```diff
 NOTE:
