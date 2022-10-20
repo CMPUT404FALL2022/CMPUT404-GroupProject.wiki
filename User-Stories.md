@@ -45,8 +45,7 @@ NOTE:
 
 - *  I want to befriend remote authors.
 
-- *  I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are 
-public]
+- *  I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
 
 - *  when someone sends me a friends only-post I want to see the likes.
 
