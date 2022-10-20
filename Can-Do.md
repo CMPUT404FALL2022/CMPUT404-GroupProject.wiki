@@ -29,8 +29,7 @@ Progress: 0/27
 
 - *  I want to befriend local authors
 
-- *  I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are 
-public]
+- *  I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
 
 - *  comments on friend posts are private only to me the original author.
 
@@ -49,8 +48,7 @@ public]
 
 - *  my server will know about my friends
 
-- *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-
-directional follow is a true friend.
+- *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi directional follow is a true friend.
 
 - *  I want to know if I have friend requests.
 
