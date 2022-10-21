@@ -14,6 +14,8 @@ NOTE:
 ## As an author:
 ```diff
 - #### .
+- *  I want a consistent identity per server.
+
 - *  I want to make public posts.
 
 - *  I want to edit public posts.
@@ -26,15 +28,13 @@ NOTE:
 
 - *  posts I create can be private to my friends.
 
-- *  I can share other authors’ public posts.
-
-- *  I can re-share other author’s friend posts with my friends.
-
 - *  posts I make can be in simple plain text.
 
 - *  posts I make can be in CommonMark.
 
-- *  I want a consistent identity per server.
+- *  I can share other authors’ public posts.
+
+- *  I can re-share other author’s friend posts with my friends.
 
 - *  I want to pull in my GitHub activity to my “stream”.
 
