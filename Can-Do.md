@@ -6,6 +6,7 @@ Progress: 0/27
 ```
 <hr>
 
+```diff
 ## As an Author:
 
 - [ ]  I want to make public posts.
@@ -56,11 +57,12 @@ Progress: 0/27
 
 ```
 
+```diff
 ## As a server admin:
 
 - [ ]  As a server admin, images can be hosted on my server.
 
-- [ ]  As a server admin, I want to host multiple authors on my server
+- [ ]  As a server admin, I want to host multiple authors on my server.
 
 - [ ]  As a server admin, I want to be able add, modify, and remove authors.
 
