@@ -7,9 +7,8 @@ Progress: 0/27
 <hr>
 
 ## As an Author:
-```diff
-- #### .
-- *  I want to make public posts.
+
+- [ ]  I want to make public posts.
 
 - *  I want to edit public posts.
 
