@@ -6,7 +6,6 @@ Progress: 0/27
 ```
 <hr>
 
-```diff
 ## As an Author:
 
 - [ ]  I want to make public posts.
@@ -49,15 +48,13 @@ Progress: 0/27
 
 - [ ]  my server will know about my friends
 
-- [ ]  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi directional follow is a true friend.
+- [ ]  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 
 - [ ]  I want to know if I have friend requests.
 
 - [ ]  I should be able to browse the public posts of everyone
 
-```
 
-```diff
 ## As a server admin:
 
 - [ ]  As a server admin, images can be hosted on my server.
@@ -66,5 +63,4 @@ Progress: 0/27
 
 - [ ]  As a server admin, I want to be able add, modify, and remove authors.
 
-```
 
