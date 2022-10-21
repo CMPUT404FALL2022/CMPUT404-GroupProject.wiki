@@ -57,8 +57,7 @@ Progress: 0/27
 ```
 
 ## As a server admin:
-```diff
-- #### .
+
 - [ ]  As a server admin, images can be hosted on my server.
 
 - [ ]  As a server admin, I want to host multiple authors on my server
