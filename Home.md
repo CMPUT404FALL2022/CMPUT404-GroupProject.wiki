@@ -11,6 +11,7 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 
 ## Meeting Record
   * [2022-10-19](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/Meeting-221019)
+  * [2022-10-22](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/Meeting-221022)
   
 
 
