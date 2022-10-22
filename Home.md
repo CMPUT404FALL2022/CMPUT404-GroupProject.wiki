@@ -18,8 +18,8 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 * [User Stories](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/user-stories)
 
 * Part 0
-  * Team up.
-  * Create Git Repo.
+  * [Team up](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/blob/main/Docs/teams.txt)
+  * [Create Git Repo](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject)
 * Part 1
   * [Can DO](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/can-do)
   * [UI](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/initial-design)
