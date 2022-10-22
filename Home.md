@@ -22,6 +22,7 @@ Welcome to the CMPUT404-SocialDistribution wiki!
   * Create Git Repo.
 * Part 1
   * [Can DO](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/can-do)
+  * [UI](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/initial-design)
 * Part 2
   * 
 * Part 3
