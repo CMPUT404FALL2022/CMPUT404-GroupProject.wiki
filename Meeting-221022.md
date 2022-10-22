@@ -4,6 +4,9 @@
 * Everyone
 
 ## Discussion
-* 
+* The frontend framework Bootstrap was introduced.
+* DjangoREST Framework was introduced for its serializer function purpose. 
+* Use of Git.
+
 ## Action item
-* 
+* Work assignment depends on UI design.
