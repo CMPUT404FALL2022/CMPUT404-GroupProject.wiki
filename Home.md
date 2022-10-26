@@ -17,6 +17,7 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 
 ## MileStone
 * [User Stories](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/user-stories)
+* [Requirements](https://github.com/KexunNiu/CMPUT404-project-socialdistribution/blob/master/project.org)
 
 * Part 0
   * [Team up](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/blob/main/Docs/teams.txt)
