@@ -14,9 +14,9 @@ NOTE:
 ## As an author:
 ```diff
 - #### .
-+ *  I want a consistent identity per server.
++ *  I want a consistent identity per server. D
 
-+ *  I want to make public posts.
++ *  I want to make public posts. D
 
 + *  I want to edit public posts.
 
@@ -28,9 +28,9 @@ NOTE:
 
 - *  posts I create can be private to my friends.
 
-+ *  posts I make can be in simple plain text.
++ *  posts I make can be in simple plain text. D
 
-+ *  posts I make can be in CommonMark.
++ *  posts I make can be in CommonMark. D
 
 + *  I can share other authors’ public posts.
 
@@ -50,19 +50,19 @@ NOTE:
 
 - *  when someone sends me a friends only-post I want to see the likes.
 
-+ *  Comments on friend posts are private only to me the original author.
++ *  Comments on friend posts are private only to me the original author. 
 
 - *  I want un-befriend local and remote authors.
 
-+ *  I want to be able to use my web-browser to manage my profile.
+- *  I want to be able to use my web-browser to manage my profile.
 
-+ *  I want to be able to use my web-browser to manage/author my posts.
+- *  I want to be able to use my web-browser to manage/author my posts.
 
-+ *  other authors cannot modify my public post.
++ *  other authors cannot modify my public post. D
 
 + *  other authors cannot modify my shared to friends' posts.
 
-+ *  I want to comment on posts that I can access.
++ *  I want to comment on posts that I can access. D
 
 + *  I want to like posts that I can access.
 
@@ -72,7 +72,7 @@ NOTE:
 
 - *  I want to know if I have friend requests.
 
-+ *  I should be able to browse the public posts of everyone.
++ *  I should be able to browse the public posts of everyone. D
 
 - *  I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).
 
@@ -81,13 +81,13 @@ NOTE:
 ## As a server admin:
 ```diff
 - #### .
-+ *  images can be hosted on my server.
++ *  images can be hosted on my server. D
 
-+ *  I want to host multiple authors on my server.
++ *  I want to host multiple authors on my server. D
 
 + *  I want to share public images with users on other servers.
 
-+ *  I want to be able to add, modify, and remove authors.
++ *  I want to be able to add, modify, and remove authors. D
 
 - *  I want to OPTIONALLY be able to allow users to sign up but require my OK to finally be on my server.
 
