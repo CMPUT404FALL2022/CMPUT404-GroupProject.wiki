@@ -8,7 +8,7 @@ Progress: 0/27
 
 ## As an Author:
 
-- [X]  I want to make public posts.
+- [ ]  I want to make public posts.
 
 - [ ]  I want to edit public posts.
 
