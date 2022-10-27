@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 23/43
+Current 11/43
 
 <hr>
 
@@ -20,7 +20,7 @@ NOTE:
 
 + *  I want to edit public posts.
 
-+ *  posts I create can link to images.
++ *  posts I create can link to images. D
 
 + *  posts I create can be images.
 
