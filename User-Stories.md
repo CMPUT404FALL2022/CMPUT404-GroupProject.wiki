@@ -85,7 +85,7 @@ NOTE:
 
 + *  I want to host multiple authors on my server. D
 
-+ *  I want to share public images with users on other servers.
+- *  I want to share public images with users on other servers.
 
 + *  I want to be able to add, modify, and remove authors. D
 
