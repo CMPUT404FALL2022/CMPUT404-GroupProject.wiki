@@ -89,7 +89,7 @@ NOTE:
 
 + *  I want to be able to add, modify, and remove authors. D
 
-- *  I want to OPTIONALLY be able to allow users to sign up but require my OK to finally be on my server.
++ *  I want to OPTIONALLY be able to allow users to sign up but require my OK to finally be on my server. D
 
 - *  I don’t want to do a heavy setup to get the posts of my author’s friends.
 
