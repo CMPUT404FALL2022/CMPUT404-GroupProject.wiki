@@ -32,9 +32,9 @@ NOTE:
 
 + *  posts I make can be in CommonMark. D
 
-+ *  I can share other authors’ public posts.
+- *  I can share other authors’ public posts.
 
-+ *  I can re-share other author’s friend posts with my friends.
+- *  I can re-share other author’s friend posts with my friends.
 
 - *  I want to pull in my GitHub activity to my “stream”.
 
@@ -54,19 +54,19 @@ NOTE:
 
 - *  I want un-befriend local and remote authors.
 
-- *  I want to be able to use my web-browser to manage my profile.
++ *  I want to be able to use my web-browser to manage my profile.
 
-- *  I want to be able to use my web-browser to manage/author my posts.
++ *  I want to be able to use my web-browser to manage/author my posts.
 
 + *  other authors cannot modify my public post. D
 
-+ *  other authors cannot modify my shared to friends' posts.
+- *  other authors cannot modify my shared to friends' posts.
 
 + *  I want to comment on posts that I can access. D
 
-+ *  I want to like posts that I can access.
+- *  I want to like posts that I can access.
 
-+ *  my server will know about my friends.
+- *  my server will know about my friends.
 
 - *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 
