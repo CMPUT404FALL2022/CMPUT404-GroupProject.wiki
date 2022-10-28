@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 13/43
+Current 14/43
 
 <hr>
 
@@ -40,7 +40,7 @@ NOTE:
 
 - *  I want to post posts to my “stream”.
 
-+ *  I want to delete my own public posts.
++ *  I want to delete my own public posts. D
 
 - *  I want to befriend local authors.
 
