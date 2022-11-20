@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 18/43
+Current 17/43
 
 <hr>
 
@@ -24,13 +24,25 @@ NOTE:
 
 + *  posts I create can be images. 
 
-- *  posts I create can be private to another author.
-
-- *  posts I create can be private to my friends.
++ *  I want to delete my own public posts. 
 
 + *  posts I make can be in simple plain text. 
 
 + *  posts I make can be in CommonMark. 
+
++ *  I want to be able to use my web-browser to manage my profile.
+
++ *  I want to be able to use my web-browser to manage/author my posts.
+
++ *  other authors cannot modify my public post. 
+
++ *  I want to comment on posts that I can access. 
+
++ *  I should be able to browse the public posts of everyone. 
+
+- *  posts I create can be private to another author.
+
+- *  posts I create can be private to my friends.
 
 - *  I can share other authors’ public posts.
 
@@ -40,8 +52,6 @@ NOTE:
 
 - *  I want to post posts to my “stream”.
 
-+ *  I want to delete my own public posts. 
-
 - *  I want to befriend local authors.
 
 - *  I want to befriend remote authors.
@@ -50,19 +60,11 @@ NOTE:
 
 - *  when someone sends me a friends only-post I want to see the likes.
 
-+ *  Comments on friend posts are private only to me the original author. 
+- *  Comments on friend posts are private only to me the original author. 
 
 - *  I want un-befriend local and remote authors.
 
-+ *  I want to be able to use my web-browser to manage my profile.
-
-+ *  I want to be able to use my web-browser to manage/author my posts.
-
-+ *  other authors cannot modify my public post. 
-
 - *  other authors cannot modify my shared to friends' posts.
-
-+ *  I want to comment on posts that I can access. 
 
 - *  I want to like posts that I can access.
 
@@ -71,8 +73,6 @@ NOTE:
 - *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 
 - *  I want to know if I have friend requests.
-
-+ *  I should be able to browse the public posts of everyone. 
 
 - *  I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).
 
@@ -85,11 +85,11 @@ NOTE:
 
 + *  I want to host multiple authors on my server. 
 
-- *  I want to share public images with users on other servers.
-
 + *  I want to be able to add, modify, and remove authors. 
 
 + *  I want to OPTIONALLY be able to allow users to sign up but require my OK to finally be on my server. 
+
+- *  I want to share public images with users on other servers.
 
 - *  I don’t want to do a heavy setup to get the posts of my author’s friends.
 
