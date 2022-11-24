@@ -40,7 +40,7 @@ NOTE:
 
 + *  I should be able to browse the public posts of everyone. 
 
-- *  posts I create can be private to another author.
++ *  posts I create can be private to another author.
 
 - *  posts I create can be private to my friends.
 
@@ -89,11 +89,11 @@ NOTE:
 
 + *  I want to OPTIONALLY be able to allow users to sign up but require my OK to finally be on my server. 
 
++ *  I want a restful interface for most operations.
+
 - *  I want to share public images with users on other servers.
 
 - *  I don’t want to do a heavy setup to get the posts of my author’s friends.
-
-- *  I want a restful interface for most operations.
 
 - *  I want to be able to add nodes to share with.
 
