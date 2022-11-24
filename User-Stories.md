@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 22/43
+Current 23/43
 
 <hr>
 
@@ -62,7 +62,7 @@ NOTE:
 
 - *  Comments on friend posts are private only to me the original author. 
 
-- *  I want un-befriend local and remote authors.
++ *  I want un-befriend local and remote authors.
 
 - *  other authors cannot modify my shared to friends' posts.
 
