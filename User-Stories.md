@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 19/43
+Current 22/43
 
 <hr>
 
@@ -52,7 +52,7 @@ NOTE:
 
 - *  I want to post posts to my “stream”.
 
-- *  I want to befriend local authors.
++ *  I want to befriend local authors.
 
 - *  I want to befriend remote authors.
 
@@ -68,9 +68,9 @@ NOTE:
 
 - *  I want to like posts that I can access.
 
-- *  my server will know about my friends.
++ *  my server will know about my friends.
 
-- *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
++ *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 
 - *  I want to know if I have friend requests.
 
