@@ -101,7 +101,7 @@ NOTE:
 
 - *  I can limit nodes connecting to me via authentication.
 
-- *  node-to-node connections can be authenticated with HTTP Basic Auth.
++ *  node-to-node connections can be authenticated with HTTP Basic Auth.
 
 - *  I can disable the node-to-node interfaces for connections that are not authenticated!
 
