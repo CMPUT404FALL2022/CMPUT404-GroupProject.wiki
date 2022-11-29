@@ -27,6 +27,6 @@ Welcome to the CMPUT404-SocialDistribution wiki!
   * [UI](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/initial-design)
 * Part 2 -Team to connect with
   * [T16](https://github.com/CMPUT404-Fall22-Project/Group-Project)
-  * [TBD]
+  * [T05]
 * Part 3
   * TBD
