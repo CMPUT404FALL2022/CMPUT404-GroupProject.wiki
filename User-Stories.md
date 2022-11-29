@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 23/43
+Current 24/43
 
 <hr>
 
@@ -42,6 +42,14 @@ NOTE:
 
 + *  posts I create can be private to another author.
 
++ *  I want to befriend local authors.
+
++ *  I want un-befriend local and remote authors.
+
++ *  my server will know about my friends.
+
++ *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
+
 - *  posts I create can be private to my friends.
 
 - *  I can share other authors’ public posts.
@@ -52,8 +60,6 @@ NOTE:
 
 - *  I want to post posts to my “stream”.
 
-+ *  I want to befriend local authors.
-
 - *  I want to befriend remote authors.
 
 - *  I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
@@ -62,15 +68,9 @@ NOTE:
 
 - *  Comments on friend posts are private only to me the original author. 
 
-+ *  I want un-befriend local and remote authors.
-
 - *  other authors cannot modify my shared to friends' posts.
 
 - *  I want to like posts that I can access.
-
-+ *  my server will know about my friends.
-
-+ *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 
 - *  I want to know if I have friend requests.
 
@@ -91,6 +91,8 @@ NOTE:
 
 + *  I want a restful interface for most operations.
 
++ *  node-to-node connections can be authenticated with HTTP Basic Auth.
+
 - *  I want to share public images with users on other servers.
 
 - *  I don’t want to do a heavy setup to get the posts of my author’s friends.
@@ -100,8 +102,6 @@ NOTE:
 - *  I want to be able to remove nodes and stop sharing with them.
 
 - *  I can limit nodes connecting to me via authentication.
-
-+ *  node-to-node connections can be authenticated with HTTP Basic Auth.
 
 - *  I can disable the node-to-node interfaces for connections that are not authenticated!
 
