@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 24/43
+Current 27/43
 
 <hr>
 
@@ -50,9 +50,13 @@ NOTE:
 
 + *  When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 
-- *  posts I create can be private to my friends.
++ *  I can share other authors’ public posts.
 
-- *  I can share other authors’ public posts.
++ *  I want to like posts that I can access.
+
++ *  other authors cannot modify my shared to friends' posts.
+
+- *  posts I create can be private to my friends.
 
 - *  I can re-share other author’s friend posts with my friends.
 
@@ -67,10 +71,6 @@ NOTE:
 - *  when someone sends me a friends only-post I want to see the likes.
 
 - *  Comments on friend posts are private only to me the original author. 
-
-- *  other authors cannot modify my shared to friends' posts.
-
-- *  I want to like posts that I can access.
 
 - *  I want to know if I have friend requests.
 
