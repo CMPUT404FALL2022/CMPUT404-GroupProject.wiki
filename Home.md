@@ -5,7 +5,7 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 | ----------- | ------ |
 | Wenhao Cao  | wcao4  |
 | Kexun Niu   | kexun  |
-| Ning Sun    | ning2  |
+| Ning Sun*    | ning2*  |
 | Mengju Liao | mengju |
 | Xuantong Ma         | xuantong    |
 
