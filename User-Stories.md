@@ -1,7 +1,7 @@
 
 [Home](https://github.com/CMPUT404FALL2022/CMPUT404-GroupProject/wiki/)
 ## Part 1 Product User Stories
-Current 27/43
+Current 29/43
 
 <hr>
 
@@ -93,13 +93,13 @@ NOTE:
 
 + *  node-to-node connections can be authenticated with HTTP Basic Auth.
 
++ *  I want to be able to add nodes to share with.
+
++ *  I want to be able to remove nodes and stop sharing with them.
+
 - *  I want to share public images with users on other servers.
 
 - *  I don’t want to do a heavy setup to get the posts of my author’s friends.
-
-- *  I want to be able to add nodes to share with.
-
-- *  I want to be able to remove nodes and stop sharing with them.
 
 - *  I can limit nodes connecting to me via authentication.
 
