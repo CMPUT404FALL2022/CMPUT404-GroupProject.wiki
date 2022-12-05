@@ -28,5 +28,6 @@ Welcome to the CMPUT404-SocialDistribution wiki!
 * Part 2 -Team to connect with
   * [T16](https://github.com/CMPUT404-Fall22-Project/Group-Project)
   * [T05]
+  * [T18]
 * Part 3
   * TBD
